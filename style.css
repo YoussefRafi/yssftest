@@ -1,3 +1,16 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+}
+
 h1 {
-    color: red;
- }
+    color: #e11d48;
+    text-align: center;
+    padding: 2rem;
+    line-height: 1.2;
+}
